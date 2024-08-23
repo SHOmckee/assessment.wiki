@@ -6,4 +6,4 @@
 Chrome　でしか動作しません。
 
 ### 診断結果
-[こちら(https://github.com/SHOmckee/assessment/wiki/Result)](Result)
+[こちら](https://github.com/SHOmckee/assessment/wiki/Result)(Results)
